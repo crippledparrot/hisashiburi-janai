@@ -1,7 +1,7 @@
 import type { ShowPlan, ShowPlanInput } from "../types";
 import type { Repo } from "./repo";
 
-const KEY = "watchflow.plans.v1";
+const KEY = "ganbare.plans.v1";
 
 /** Demo mode: plans live in this browser's localStorage. */
 export class LocalRepo implements Repo {

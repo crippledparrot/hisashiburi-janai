@@ -12,7 +12,7 @@ import { Button, Input, Label } from "./ui";
 type Mode = "signin" | "signup" | "forgot";
 
 const COPY: Record<Mode, { title: string; subtitle: string; submit: string }> = {
-  signin: { title: "Welcome to WatchFlow", subtitle: "Sign in to continue", submit: "Sign in" },
+  signin: { title: "Welcome to ganbare!", subtitle: "Sign in to continue", submit: "Sign in" },
   signup: { title: "Create your account", subtitle: "Start planning your binge-watching", submit: "Create account" },
   forgot: { title: "Reset your password", subtitle: "We'll email you a link to set a new one", submit: "Send reset link" },
 };
@@ -38,9 +38,9 @@ export function LoginForm() {
   if (!isSupabaseConfigured) {
     return (
       <Shell>
-        <h1 className="text-center font-heading text-2xl font-bold">Welcome to WatchFlow</h1>
+        <h1 className="text-center font-heading text-2xl font-bold">Welcome to ganbare!</h1>
         <p className="mt-3 text-center text-sm text-muted-foreground">
-          Supabase isn&apos;t configured, so WatchFlow is running in demo mode and saving to this browser. Add your Supabase keys to{" "}
+          Supabase isn&apos;t configured, so ganbare! is running in demo mode and saving to this browser. Add your Supabase keys to{" "}
           <code className="text-foreground">.env.local</code> to turn on accounts.
         </p>
         <Link href="/" className="mt-6 block">
@@ -165,7 +165,7 @@ export function Shell({ children }: { children: ReactNode }) {
   return (
     <div className="flex min-h-svh items-center justify-center bg-background px-4 py-10">
       <div className="w-full max-w-sm">
-        <Image src="/logo.svg" alt="WatchFlow" width={72} height={72} className="mx-auto mb-6 rounded-2xl" priority />
+        <Image src="/logo.svg" alt="ganbare!" width={72} height={72} className="mx-auto mb-6 rounded-2xl" priority />
         <div className="rounded-xl border border-border/60 bg-card p-6 shadow-2xl">{children}</div>
       </div>
     </div>

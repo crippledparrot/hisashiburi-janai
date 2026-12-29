@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "WatchFlow",
-    short_name: "WatchFlow",
+    name: "ganbare!",
+    short_name: "ganbare!",
     description: "Plan your binge-watching schedule.",
     start_url: "/",
     display: "standalone",

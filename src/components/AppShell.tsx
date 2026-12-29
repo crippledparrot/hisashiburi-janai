@@ -29,7 +29,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/20 transition-colors group-hover:bg-primary/30">
               <Tv className="h-5 w-5 text-primary" />
             </div>
-            <span className="font-heading text-xl font-bold tracking-tight">WatchFlow</span>
+            <span className="font-heading text-xl font-bold tracking-tight">ganbare!</span>
           </Link>
           <nav className="flex items-center gap-1">
             {NAV.map(({ href, label, icon: Icon }) => (

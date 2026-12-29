@@ -8,9 +8,9 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const spaceGrotesk = Space_Grotesk({ variable: "--font-space-grotesk", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "WatchFlow", template: "%s · WatchFlow" },
-  description: "Plan your binge-watching: pick a show and a finish date, and WatchFlow builds your schedule.",
-  appleWebApp: { capable: true, title: "WatchFlow", statusBarStyle: "black-translucent" },
+  title: { default: "ganbare!", template: "%s · ganbare!" },
+  description: "Plan your binge-watching: pick a show and a finish date, and ganbare! builds your schedule.",
+  appleWebApp: { capable: true, title: "ganbare!", statusBarStyle: "black-translucent" },
 };
 
 export const viewport: Viewport = { themeColor: "#0d0c12" };

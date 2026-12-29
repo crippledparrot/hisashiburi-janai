@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* WatchFlow theme (carried over from the Base44 app): near-black violet, purple primary. */
+/* ganbare! theme (carried over from the Base44 app): near-black violet, purple primary. */
 @theme inline {
   --font-sans: var(--font-inter);
   --font-body: var(--font-inter);

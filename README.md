@@ -1,6 +1,6 @@
-# WatchFlow
+# ganbare!
 
-Plan your binge-watching. Pick a show and a finish date, choose which days you watch, and WatchFlow spreads the episodes out and tells you how much to watch each day.
+Plan your binge-watching. Pick a show and a finish date, choose which days you watch, and ganbare! spreads the episodes out and tells you how much to watch each day.
 Next.js (App Router) · TypeScript · Tailwind CSS · Supabase · TVmaze.
 
 Rebuilt from the original Base44 app (smart-watch-pacing.base44.app) with the same screens, theme and scheduling math.

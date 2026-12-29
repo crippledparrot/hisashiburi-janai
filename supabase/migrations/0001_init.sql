@@ -1,4 +1,4 @@
--- WatchFlow schema: one table of show plans (the Base44 `ShowPlan` entity).
+-- ganbare! schema: one table of show plans (the Base44 `ShowPlan` entity).
 -- Every row belongs to a user; row-level security keeps each watchlist private.
 -- Safe to re-run.
 
